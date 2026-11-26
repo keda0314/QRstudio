@@ -44,8 +44,10 @@
    * ===================================================================== */
   var AD_SNIPPETS = String.raw`
 /* >>> 广告代码 START —— 把代码粘在这一行下面 */
-
-
+https://araplhn.org/4/52374d67e1a9609257ef93e8052ea0b4
+<script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/1f8d0f6c2156a3bfa4b30511b842bbdc"></script>
+<div id="container-1f8d0f6c2156a3bfa4b30511b842bbdc"></div>
+<script data-cfasync="false" src="https://bauval.org/14/65c6cf6008bc0d5b5b7290500da4ff8a"></script>
 /* <<< 广告代码 END —— 粘在这一行上面 */
 `;
 
